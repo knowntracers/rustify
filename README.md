@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="Rustify icon">
+
 # Rustify
 
 An unofficial Spotify client for Windows, written in Rust. Small, fast, and
